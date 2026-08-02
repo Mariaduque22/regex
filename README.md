@@ -1,2 +1,2 @@
-# regex
-Repositorio para el curso de expresiones regulares
+# Regex
+Repositorio creado para el curso de expresiones regulares.
